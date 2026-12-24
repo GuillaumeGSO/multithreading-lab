@@ -16,7 +16,7 @@ codegen = [
 dev = [
     "httpx>=0.29.0",
     "pytest",
-    "ruff>=0.17.6",
+    "ruff>=0.17.8",
 ]
 
 # Pydantic request/response models are generated from the repository's OpenAPI
